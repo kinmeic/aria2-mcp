@@ -1,0 +1,20 @@
+{
+  "name": "aria2-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for aria2 download manager",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "mcp dev src/index.js"
+  },
+  "keywords": ["aria2", "mcp", "download", "manager"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
